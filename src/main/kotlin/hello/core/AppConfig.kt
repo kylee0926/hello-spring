@@ -14,4 +14,9 @@ class AppConfig {
     fun orderService(): OrderService {
         return OrderService(discountPolicy = this.discountPolicy())
     }
+
+    @Bean
+    fun rateDiscountPolicy(): DiscountPolicy {
+        return RateDiscountPolicy()
+    }
 }
