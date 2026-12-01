@@ -1,5 +1,8 @@
 package hello.core
 
+import org.springframework.stereotype.Component
+
+@Component
 class FixDiscountPolicy: DiscountPolicy {
     override fun discount(grade: Grade, price: Int): Int{
         when (grade) {

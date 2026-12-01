@@ -1,5 +1,11 @@
 package hello.core
 
+import org.springframework.context.annotation.Primary
+import org.springframework.stereotype.Component
+
+
+@Component
+@Primary
 class RateDiscountPolicy: DiscountPolicy {
     override fun discount(grade: Grade, price: Int): Int {
         var discountPrice: Int = 0

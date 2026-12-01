@@ -7,13 +7,11 @@ import org.springframework.context.annotation.Configuration
 class AppConfig {
     @Bean
     fun discountPolicy(): DiscountPolicy {
-        println("call discountpolicy")
         return FixDiscountPolicy()
     }
 
     @Bean
     fun orderService(): OrderService {
-        println("call orderService")
         return OrderService(discountPolicy = this.discountPolicy())
     }
 
